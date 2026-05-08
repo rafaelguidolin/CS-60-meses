@@ -1,0 +1,1721 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contratos Renovados 60 Meses – BR</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f4f8;color:#1e293b;font-size:13px}
+.container{max-width:1280px;margin:0 auto;padding:28px 20px}
+.header{background:linear-gradient(135deg,#08111F,#0d2240);color:white;padding:32px 36px;border-radius:14px;margin-bottom:24px;border:1px solid rgba(245,186,26,.25)}
+.header h1{font-size:24px;font-weight:800;color:#F5BA1A;margin-bottom:5px}
+.header p{font-size:13px;opacity:.75;margin-bottom:3px}
+.header .meta{margin-top:10px;font-size:11px;opacity:.45}
+.kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:24px}
+.kpi{background:white;border-radius:10px;padding:16px 18px;box-shadow:0 1px 4px rgba(0,0,0,.08);border-top:3px solid #F5BA1A}
+.kpi .lbl{font-size:10px;color:#64748b;text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px}
+.kpi .val{font-size:21px;font-weight:800;color:#08111F}
+.kpi .sub{font-size:11px;color:#94a3b8;margin-top:2px}
+.section{background:white;border-radius:10px;padding:22px;margin-bottom:18px;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+.section h2{font-size:15px;font-weight:700;color:#08111F;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #e2e8f0}
+.section h3{font-size:13px;font-weight:600;color:#334155;margin:16px 0 8px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{background:#08111F;color:#F5BA1A;padding:9px 10px;text-align:left;font-weight:600;font-size:11px}
+td{padding:8px 10px;border-bottom:1px solid #e2e8f0;vertical-align:middle}
+tr:hover td{background:#f8fafc}
+tr:nth-child(even) td{background:#fafbfc}
+.badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:10px;font-weight:600}
+.bg{background:#dcfce7;color:#15803d}.bb{background:#dbeafe;color:#1d4ed8}.br{background:#fee2e2;color:#dc2626}.bk{background:#f1f5f9;color:#64748b}.by{background:#fef9c3;color:#a16207}.bgold{background:#fef3c7;color:#92400e}
+.sp{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700;color:white}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.accel-banner{background:linear-gradient(135deg,#08111F,#1a3a6b);border-radius:10px;padding:18px;margin-bottom:18px;color:white;border:1px solid rgba(245,186,26,.3)}
+.accel-banner h3{color:#F5BA1A;font-size:14px;margin-bottom:12px}
+.accel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.accel-item{background:rgba(255,255,255,.07);border-radius:8px;padding:12px;text-align:center}
+.accel-item .albl{font-size:10px;opacity:.6;text-transform:uppercase;letter-spacing:.4px}
+.accel-item .aval{font-size:18px;font-weight:800;color:#F5BA1A;margin:4px 0}
+.accel-item .asub{font-size:10px;opacity:.5}
+.opp-section{background:linear-gradient(135deg,#08111F,#0d2240);border-radius:14px;padding:26px;margin-top:24px;border:1px solid rgba(245,186,26,.2)}
+.opp-section h2{color:#F5BA1A;font-size:17px;font-weight:800;margin-bottom:6px}
+.opp-section .sub-title{color:rgba(255,255,255,.55);font-size:12px;margin-bottom:20px}
+.opp-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:16px;margin-bottom:12px;transition:all .2s}
+.opp-card:hover{background:rgba(255,255,255,.09);border-color:rgba(245,186,26,.4)}
+.opp-card .rank{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-weight:900;font-size:13px;margin-right:10px;flex-shrink:0}
+.opp-card .opp-name{color:white;font-weight:700;font-size:13px}
+.opp-card .opp-name a{color:#F5BA1A;text-decoration:underline;text-decoration-color:rgba(245,186,26,.4)}
+.opp-card .opp-name a:hover{color:white}
+.opp-card .opp-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.opp-card .opp-meta .m{font-size:11px;color:rgba(255,255,255,.55)}
+.opp-card .opp-meta .mv{font-size:11px;color:white;font-weight:600}
+.opp-card .reasons{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.opp-card .reason{font-size:10px;padding:2px 7px;border-radius:10px;background:rgba(255,255,255,.08);color:rgba(255,255,255,.7)}
+.opp-card .reason.accel{background:rgba(34,197,94,.15);color:#86efac}
+.urgency-high{background:rgba(239,68,68,.2);color:#fca5a5;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:700}
+.urgency-mid{background:rgba(59,130,246,.2);color:#93c5fd;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:700}
+.urgency-low{background:rgba(34,197,94,.2);color:#86efac;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:700}
+.opp-row{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:start}
+.score-pill{padding:3px 12px;border-radius:20px;font-size:12px;font-weight:800}
+.accel-val{font-size:12px;font-weight:700;padding:2px 6px;border-radius:6px}
+.accel-pos{background:rgba(34,197,94,.2);color:#86efac}
+.accel-high{background:rgba(34,197,94,.3);color:#4ade80}
+.accel-neg{background:rgba(239,68,68,.2);color:#fca5a5}
+.benchmark-box{background:rgba(245,186,26,.08);border:1px solid rgba(245,186,26,.2);border-radius:8px;padding:12px;margin-bottom:16px;color:rgba(255,255,255,.7);font-size:11px}
+.benchmark-box strong{color:#F5BA1A}
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>🏆 Análise de Renovações 60 Meses — CS BR</h1>
+  <p>Padrões identificados nos contratos renovados e oportunidades para replicar</p>
+  <p>Contas BR analisadas: 8 | Excluindo Modec (conta MX)</p>
+  <div class="meta">Gerado em 08/05/2026, 09:40:15 • Portal HubSpot: 7933635 • Todos os valores em USD (US$1 = R$5,15)</div>
+</div>
+
+<!-- KPIs -->
+<div class="kpi-grid">
+  <div class="kpi"><div class="lbl">ARR Total (USD)</div><div class="val">$1,007,990</div><div class="sub">8 contratos renovados</div></div>
+  <div class="kpi"><div class="lbl">Score Médio de Churn</div><div class="val">2.7/10</div><div class="sub">1–4 = saudável (meta)</div></div>
+  <div class="kpi"><div class="lbl">Features Acessadas (média)</div><div class="val">9.3/10</div><div class="sub">Alta adoção do produto</div></div>
+  <div class="kpi"><div class="lbl">Atividades Médias 6m</div><div class="val">72</div><div class="sub">Benchmark de engajamento</div></div>
+  <div class="kpi"><div class="lbl">Aceleração Média vs Hist.</div><div class="val" style="color:#22c55e">+80%</div><div class="sub">Padrão nos renovados</div></div>
+</div>
+
+<!-- ACCELERATION BANNER -->
+<div class="accel-banner">
+  <h3>🚀 Padrão de Aceleração Identificado nos Renovados</h3>
+  <div class="accel-grid">
+    <div class="accel-item"><div class="albl">Atividades 6m Pré-Renovação</div><div class="aval">72</div><div class="asub">Média do grupo</div></div>
+    <div class="accel-item"><div class="albl">Aceleração vs Histórico</div><div class="aval">+80%</div><div class="asub">Média do grupo</div></div>
+    <div class="accel-item"><div class="albl">Churn Score</div><div class="aval">≤ 4</div><div class="asub">Todos com score saudável</div></div>
+    <div class="accel-item"><div class="albl">Features Acessadas</div><div class="aval">9.3/10</div><div class="asub">Alta ativação</div></div>
+  </div>
+  <p style="margin-top:12px;font-size:11px;opacity:.5">Fonte: 8 contratos renovados por 60 meses no pipeline CS BR. A aceleração de atividades nos 6 meses pré-renovação foi o principal padrão identificado.</p>
+</div>
+
+<!-- SECTION 1: VISÃO GERAL -->
+<div class="section">
+<h2>📋 Contratos Renovados por 60 Meses — Visão Geral</h2>
+<table>
+<thead><tr>
+  <th>#</th><th>Conta</th><th>Setor</th><th>Vertical</th><th>ARR (USD)</th>
+  <th>Churn Score</th><th>Projeto Saudável</th><th>Features</th><th>Qtd Renovações</th>
+</tr></thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Limeira do Oeste/MG</a></td>
+  <td><span class="badge bk">SUGAR ALCOHOL</span></td>
+  <td>Fuel and Energy</td>
+  <td style="font-weight:700">$70,757</td>
+  <td><span class="badge" style="background:#3b82f622;color:#3b82f6;font-weight:700">3/10</span><br><span style="font-size:10px;color:#94a3b8">Saudável</span></td>
+  <td style="text-align:center"><span class="badge bg">Sim</span><br><span style="font-size:10px;color:#94a3b8">2 KPIs ok</span></td>
+  <td style="text-align:center;font-weight:700">9/10</td>
+  <td style="text-align:center"><span class="badge bb">2</span></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Iturama/MG</a></td>
+  <td><span class="badge bk">SUGAR ALCOHOL</span></td>
+  <td>Fuel and Energy</td>
+  <td style="font-weight:700">$98,718</td>
+  <td><span class="badge" style="background:#3b82f622;color:#3b82f6;font-weight:700">4/10</span><br><span style="font-size:10px;color:#94a3b8">Saudável</span></td>
+  <td style="text-align:center"><span class="badge bg">Sim</span><br><span style="font-size:10px;color:#94a3b8">2 KPIs ok</span></td>
+  <td style="text-align:center;font-weight:700">9/10</td>
+  <td style="text-align:center"><span class="badge bb">3</span></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Campo Florido/MG</a></td>
+  <td><span class="badge bk">SUGAR ALCOHOL</span></td>
+  <td>Fuel and Energy</td>
+  <td style="font-weight:700">$100,116</td>
+  <td><span class="badge" style="background:#3b82f622;color:#3b82f6;font-weight:700">4/10</span><br><span style="font-size:10px;color:#94a3b8">Saudável</span></td>
+  <td style="text-align:center"><span class="badge br">Não</span><br><span style="font-size:10px;color:#94a3b8">1 KPIs ok</span></td>
+  <td style="text-align:center;font-weight:700">10/10</td>
+  <td style="text-align:center"><span class="badge bb">2</span></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Carneirinho/MG</a></td>
+  <td><span class="badge bk">SUGAR ALCOHOL</span></td>
+  <td>Fuel and Energy</td>
+  <td style="font-weight:700">$67,611</td>
+  <td><span class="badge" style="background:#22c55e22;color:#22c55e;font-weight:700">1/10</span><br><span style="font-size:10px;color:#94a3b8">Muito Saudável</span></td>
+  <td style="text-align:center"><span class="badge br">Não</span><br><span style="font-size:10px;color:#94a3b8">1 KPIs ok</span></td>
+  <td style="text-align:center;font-weight:700">9/10</td>
+  <td style="text-align:center"><span class="badge bb">2</span></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/31043463746" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Placas do Brasil</a></td>
+  <td><span class="badge bk">BUILDING MATERIALS</span></td>
+  <td>Pulp and Paper</td>
+  <td style="font-weight:700">$79,060</td>
+  <td><span class="badge" style="background:#3b82f622;color:#3b82f6;font-weight:700">3/10</span><br><span style="font-size:10px;color:#94a3b8">Saudável</span></td>
+  <td style="text-align:center"><span class="badge br">Não</span><br><span style="font-size:10px;color:#94a3b8">1 KPIs ok</span></td>
+  <td style="text-align:center;font-weight:700">9/10</td>
+  <td style="text-align:center"><span class="badge bb">1</span></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ)</a></td>
+  <td><span class="badge bk">FOOD PRODUCTION</span></td>
+  <td>Fuel and Energy</td>
+  <td style="font-weight:700">$170,283</td>
+  <td><span class="badge" style="background:#94a3b822;color:#94a3b8;font-weight:700">---</span><br><span style="font-size:10px;color:#94a3b8">---</span></td>
+  <td style="text-align:center"><span class="badge bg">Sim</span><br><span style="font-size:10px;color:#94a3b8">2 KPIs ok</span></td>
+  <td style="text-align:center;font-weight:700">9/10</td>
+  <td style="text-align:center"><span class="badge bb">2</span></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ) - [TracOS]</a></td>
+  <td><span class="badge bk">FOOD PRODUCTION</span></td>
+  <td>Fuel and Energy</td>
+  <td style="font-weight:700">$89,103</td>
+  <td><span class="badge" style="background:#3b82f622;color:#3b82f6;font-weight:700">3/10</span><br><span style="font-size:10px;color:#94a3b8">Saudável</span></td>
+  <td style="text-align:center"><span class="badge bg">Sim</span><br><span style="font-size:10px;color:#94a3b8">2 KPIs ok</span></td>
+  <td style="text-align:center;font-weight:700">9/10</td>
+  <td style="text-align:center"><span class="badge bb">1</span></td>
+</tr>
+<tr>
+  <td>8</td>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/32059413789" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Nissan - Resende - RJ</a></td>
+  <td><span class="badge bk">AUTOMOTIVE</span></td>
+  <td>Discrete Industry</td>
+  <td style="font-weight:700">$332,342</td>
+  <td><span class="badge" style="background:#22c55e22;color:#22c55e;font-weight:700">1/10</span><br><span style="font-size:10px;color:#94a3b8">Muito Saudável</span></td>
+  <td style="text-align:center"><span class="badge bg">Sim</span><br><span style="font-size:10px;color:#94a3b8">3 KPIs ok</span></td>
+  <td style="text-align:center;font-weight:700">10/10</td>
+  <td style="text-align:center"><span class="badge bb">11</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION 2: ATIVIDADES 6M -->
+<div class="section">
+<h2>📞 Atividades 6 Meses Pré-Renovação vs Média Histórica</h2>
+<p style="font-size:11px;color:#64748b;margin-bottom:12px">Janela de 6 meses anterior à <code>contract_expiring</code> de cada conta. Média histórica = total de atividades / total de períodos de 6m desde criação do deal.</p>
+<table>
+<thead><tr>
+  <th>Conta</th><th>Janela Analisada</th>
+  <th>Ligações</th><th>Reuniões</th><th>Emails</th><th>Notas</th><th style="background:#1a3a6b">Total 6m</th>
+  <th style="background:#1a3a6b">Média Hist. /6m</th><th style="background:#1a3a6b">Variação vs Hist.</th>
+</tr></thead>
+<tbody>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Limeira do Oeste/MG</a></td>
+  <td style="font-size:11px;color:#64748b">2025-10-01 — 2026-03-30</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">9</td>
+  <td style="text-align:center">28</td>
+  <td style="text-align:center">7</td>
+  <td style="text-align:center;font-weight:700;background:#f0f4f8">78</td>
+  <td style="text-align:center;background:#f0f4f8">78</td>
+  <td style="text-align:center;background:#f0f4f8;color:#94a3b8">---</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Iturama/MG</a></td>
+  <td style="font-size:11px;color:#64748b">2025-10-01 — 2026-03-30</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">10</td>
+  <td style="text-align:center">13</td>
+  <td style="text-align:center;font-weight:700;background:#f0f4f8">40</td>
+  <td style="text-align:center;background:#f0f4f8">18.2</td>
+  <td style="text-align:center;background:#f0f4f8;color:#16a34a;font-weight:700">+120.2%</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Campo Florido/MG</a></td>
+  <td style="font-size:11px;color:#64748b">2025-10-01 — 2026-03-30</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">20</td>
+  <td style="text-align:center">15</td>
+  <td style="text-align:center;font-weight:700;background:#f0f4f8">65</td>
+  <td style="text-align:center;background:#f0f4f8">27.8</td>
+  <td style="text-align:center;background:#f0f4f8;color:#16a34a;font-weight:700">+133.9%</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Carneirinho/MG</a></td>
+  <td style="font-size:11px;color:#64748b">2025-10-01 — 2026-03-30</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">7</td>
+  <td style="text-align:center">27</td>
+  <td style="text-align:center">10</td>
+  <td style="text-align:center;font-weight:700;background:#f0f4f8">78</td>
+  <td style="text-align:center;background:#f0f4f8">75.4</td>
+  <td style="text-align:center;background:#f0f4f8;color:#3b82f6;font-weight:700">+3.4%</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/31043463746" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Placas do Brasil</a></td>
+  <td style="font-size:11px;color:#64748b">2025-01-01 — 2025-06-30</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">9</td>
+  <td style="text-align:center">17</td>
+  <td style="text-align:center">9</td>
+  <td style="text-align:center;font-weight:700;background:#f0f4f8">43</td>
+  <td style="text-align:center;background:#f0f4f8">23.8</td>
+  <td style="text-align:center;background:#f0f4f8;color:#16a34a;font-weight:700">+81.0%</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ)</a></td>
+  <td style="font-size:11px;color:#64748b">2025-03-05 — 2025-09-01</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center">26</td>
+  <td style="text-align:center">7</td>
+  <td style="text-align:center;font-weight:700;background:#f0f4f8">56</td>
+  <td style="text-align:center;background:#f0f4f8">30.1</td>
+  <td style="text-align:center;background:#f0f4f8;color:#16a34a;font-weight:700">+86.3%</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ) - [TracOS]</a></td>
+  <td style="font-size:11px;color:#64748b">2025-04-26 — 2025-10-23</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">8</td>
+  <td style="text-align:center">41</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center;font-weight:700;background:#f0f4f8">75</td>
+  <td style="text-align:center;background:#f0f4f8">34.2</td>
+  <td style="text-align:center;background:#f0f4f8;color:#16a34a;font-weight:700">+119.1%</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/32059413789" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Nissan - Resende - RJ</a></td>
+  <td style="font-size:11px;color:#64748b">2025-06-24 — 2025-12-21</td>
+  <td style="text-align:center">0</td>
+  <td style="text-align:center">3</td>
+  <td style="text-align:center">67</td>
+  <td style="text-align:center">34</td>
+  <td style="text-align:center;font-weight:700;background:#f0f4f8">144</td>
+  <td style="text-align:center;background:#f0f4f8">122.6</td>
+  <td style="text-align:center;background:#f0f4f8;color:#3b82f6;font-weight:700">+17.5%</td>
+</tr>
+</tbody>
+</table>
+<p style="font-size:10px;color:#94a3b8;margin-top:10px">⚡ A aceleração positiva nos 6 meses pré-renovação é um forte preditor de renovação de longo prazo. Média do grupo renovado: <strong>+80%</strong> vs histórico individual.</p>
+</div>
+
+<!-- SECTION 3: SAÚDE & PRODUTO -->
+<div class="section">
+<h2>🔬 Saúde do Produto & Savings</h2>
+<table>
+<thead><tr>
+  <th>Conta</th><th>Failure Rate</th><th>Falhas 180d</th>
+  <th>Savings Logados</th><th>Savings (USD)</th>
+  <th>SmartTracs</th><th>Gateways</th>
+</tr></thead>
+<tbody>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Limeira do Oeste/MG</a></td>
+  <td style="text-align:center">28%</td>
+  <td style="text-align:center">26</td>
+  <td style="text-align:center"><span class="badge bg">Sim</span></td>
+  <td style="font-weight:700;color:#15803d">$0</td>
+  <td style="text-align:center">285</td>
+  <td style="text-align:center">15</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Iturama/MG</a></td>
+  <td style="text-align:center">34%</td>
+  <td style="text-align:center">20</td>
+  <td style="text-align:center"><span class="badge bg">Sim</span></td>
+  <td style="font-weight:700;color:#15803d">$38,573</td>
+  <td style="text-align:center">420</td>
+  <td style="text-align:center">13</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Campo Florido/MG</a></td>
+  <td style="text-align:center">18%</td>
+  <td style="text-align:center">18</td>
+  <td style="text-align:center"><span class="badge bg">Sim</span></td>
+  <td style="font-weight:700;color:#15803d">$240</td>
+  <td style="text-align:center">420</td>
+  <td style="text-align:center">20</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Carneirinho/MG</a></td>
+  <td style="text-align:center">15%</td>
+  <td style="text-align:center">4</td>
+  <td style="text-align:center"><span class="badge bg">Sim</span></td>
+  <td style="font-weight:700;color:#15803d">$0</td>
+  <td style="text-align:center">270</td>
+  <td style="text-align:center">15</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/31043463746" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Placas do Brasil</a></td>
+  <td style="text-align:center">22%</td>
+  <td style="text-align:center">65</td>
+  <td style="text-align:center"><span class="badge bg">Sim</span></td>
+  <td style="font-weight:700;color:#15803d">$3,614,932</td>
+  <td style="text-align:center">180</td>
+  <td style="text-align:center">15</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ)</a></td>
+  <td style="text-align:center">17%</td>
+  <td style="text-align:center">69</td>
+  <td style="text-align:center"><span class="badge bg">Sim</span></td>
+  <td style="font-weight:700;color:#15803d">$264,853</td>
+  <td style="text-align:center">520</td>
+  <td style="text-align:center">40</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ) - [TracOS]</a></td>
+  <td style="text-align:center">17%</td>
+  <td style="text-align:center">69</td>
+  <td style="text-align:center"><span class="badge bg">Sim</span></td>
+  <td style="font-weight:700;color:#15803d">$264,853</td>
+  <td style="text-align:center">560</td>
+  <td style="text-align:center">-</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/32059413789" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Nissan - Resende - RJ</a></td>
+  <td style="text-align:center">54%</td>
+  <td style="text-align:center">97</td>
+  <td style="text-align:center"><span class="badge bg">Sim</span></td>
+  <td style="font-weight:700;color:#15803d">$473,731</td>
+  <td style="text-align:center">1213</td>
+  <td style="text-align:center">112</td>
+</tr>
+</tbody>
+</table>
+<p style="font-size:10px;color:#94a3b8;margin-top:8px">*Identificação de Falhas (Failure Rate) reflete a taxa de falhas corretamente identificadas pela plataforma. Todos os valores financeiros exibidos em USD (US$1 = R$5,15).</p>
+</div>
+
+<!-- SECTION 4: FEATURES ACESSADAS -->
+<div class="section">
+<h2>🎯 Adoção de Features & Contexto de Renovação</h2>
+<p style="font-size:11px;color:#64748b;margin-bottom:12px">
+  <strong>Contexto:</strong> A média de features acessadas nas 8 contas renovadas é <strong>9.3/10</strong> — significativamente acima da média geral da base CS BR (5–6/10), o que indica que <strong>alta adoção de produto é um padrão crítico</strong> em renovações de longo prazo.
+</p>
+<table>
+<thead><tr>
+  <th>Conta</th><th>Features Acessadas</th><th>Churn Score</th><th>Setor / Indústria</th><th>Notas de Contato</th><th>Renovações Assoc.</th>
+</tr></thead>
+<tbody>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Limeira do Oeste/MG</a></td>
+  <td style="text-align:center">
+    <div style="display:flex;align-items:center;gap:6px">
+      <div style="flex:1;background:#e2e8f0;border-radius:4px;height:6px;max-width:80px">
+        <div style="width:90%;background:#F5BA1A;height:6px;border-radius:4px"></div>
+      </div>
+      <span style="font-weight:700">9/10</span>
+    </div>
+  </td>
+  <td style="text-align:center"><span style="font-weight:700;color:#3b82f6">3</span></td>
+  <td>SUGAR ALCOHOL</td>
+  <td style="text-align:center">183</td>
+  <td style="text-align:center"><span class="badge bb">2x</span></td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Iturama/MG</a></td>
+  <td style="text-align:center">
+    <div style="display:flex;align-items:center;gap:6px">
+      <div style="flex:1;background:#e2e8f0;border-radius:4px;height:6px;max-width:80px">
+        <div style="width:90%;background:#F5BA1A;height:6px;border-radius:4px"></div>
+      </div>
+      <span style="font-weight:700">9/10</span>
+    </div>
+  </td>
+  <td style="text-align:center"><span style="font-weight:700;color:#3b82f6">4</span></td>
+  <td>SUGAR ALCOHOL</td>
+  <td style="text-align:center">95</td>
+  <td style="text-align:center"><span class="badge bb">3x</span></td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Campo Florido/MG</a></td>
+  <td style="text-align:center">
+    <div style="display:flex;align-items:center;gap:6px">
+      <div style="flex:1;background:#e2e8f0;border-radius:4px;height:6px;max-width:80px">
+        <div style="width:100%;background:#F5BA1A;height:6px;border-radius:4px"></div>
+      </div>
+      <span style="font-weight:700">10/10</span>
+    </div>
+  </td>
+  <td style="text-align:center"><span style="font-weight:700;color:#3b82f6">4</span></td>
+  <td>SUGAR ALCOHOL</td>
+  <td style="text-align:center">105</td>
+  <td style="text-align:center"><span class="badge bb">2x</span></td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Carneirinho/MG</a></td>
+  <td style="text-align:center">
+    <div style="display:flex;align-items:center;gap:6px">
+      <div style="flex:1;background:#e2e8f0;border-radius:4px;height:6px;max-width:80px">
+        <div style="width:90%;background:#F5BA1A;height:6px;border-radius:4px"></div>
+      </div>
+      <span style="font-weight:700">9/10</span>
+    </div>
+  </td>
+  <td style="text-align:center"><span style="font-weight:700;color:#22c55e">1</span></td>
+  <td>SUGAR ALCOHOL</td>
+  <td style="text-align:center">161</td>
+  <td style="text-align:center"><span class="badge bb">2x</span></td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/31043463746" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Placas do Brasil</a></td>
+  <td style="text-align:center">
+    <div style="display:flex;align-items:center;gap:6px">
+      <div style="flex:1;background:#e2e8f0;border-radius:4px;height:6px;max-width:80px">
+        <div style="width:90%;background:#F5BA1A;height:6px;border-radius:4px"></div>
+      </div>
+      <span style="font-weight:700">9/10</span>
+    </div>
+  </td>
+  <td style="text-align:center"><span style="font-weight:700;color:#3b82f6">3</span></td>
+  <td>BUILDING MATERIALS</td>
+  <td style="text-align:center">100</td>
+  <td style="text-align:center"><span class="badge bb">1x</span></td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ)</a></td>
+  <td style="text-align:center">
+    <div style="display:flex;align-items:center;gap:6px">
+      <div style="flex:1;background:#e2e8f0;border-radius:4px;height:6px;max-width:80px">
+        <div style="width:90%;background:#F5BA1A;height:6px;border-radius:4px"></div>
+      </div>
+      <span style="font-weight:700">9/10</span>
+    </div>
+  </td>
+  <td style="text-align:center"><span style="font-weight:700;color:#94a3b8">-</span></td>
+  <td>FOOD PRODUCTION</td>
+  <td style="text-align:center">164</td>
+  <td style="text-align:center"><span class="badge bb">2x</span></td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ) - [TracOS]</a></td>
+  <td style="text-align:center">
+    <div style="display:flex;align-items:center;gap:6px">
+      <div style="flex:1;background:#e2e8f0;border-radius:4px;height:6px;max-width:80px">
+        <div style="width:90%;background:#F5BA1A;height:6px;border-radius:4px"></div>
+      </div>
+      <span style="font-weight:700">9/10</span>
+    </div>
+  </td>
+  <td style="text-align:center"><span style="font-weight:700;color:#3b82f6">3</span></td>
+  <td>FOOD PRODUCTION</td>
+  <td style="text-align:center">182</td>
+  <td style="text-align:center"><span class="badge bb">1x</span></td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/32059413789" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Nissan - Resende - RJ</a></td>
+  <td style="text-align:center">
+    <div style="display:flex;align-items:center;gap:6px">
+      <div style="flex:1;background:#e2e8f0;border-radius:4px;height:6px;max-width:80px">
+        <div style="width:100%;background:#F5BA1A;height:6px;border-radius:4px"></div>
+      </div>
+      <span style="font-weight:700">10/10</span>
+    </div>
+  </td>
+  <td style="text-align:center"><span style="font-weight:700;color:#22c55e">1</span></td>
+  <td>AUTOMOTIVE</td>
+  <td style="text-align:center">345</td>
+  <td style="text-align:center"><span class="badge bb">11x</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION 5: NEXT STEPS -->
+<div class="section">
+<h2>📝 Próximos Passos & Deals de Renovação em Aberto</h2>
+<table>
+<thead><tr>
+  <th>Conta</th><th>Status Renovação</th><th>Deals Sales Abertos</th><th>Último Next Step</th>
+</tr></thead>
+<tbody>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Limeira do Oeste/MG</a></td>
+  <td><span class="badge bk">Atrasado</span></td>
+  <td style="text-align:center"><span class="badge bb">10 deals</span></td>
+  <td style="font-size:11px;max-width:300px;color:#475569">16/07 - Fup no Breno para entender como foi a visita de mapeamento.
+
+07/07 - Reunião Mensal com todas unidades para duvidas</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Iturama/MG</a></td>
+  <td><span class="badge bk">Atrasado</span></td>
+  <td style="text-align:center"><span class="badge bb">10 deals</span></td>
+  <td style="font-size:11px;max-width:300px;color:#475569">(04/07) Reforçar com Breno a ficha técnica e solicitar apoio do Claudevan</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Campo Florido/MG</a></td>
+  <td><span class="badge bk">Atrasado</span></td>
+  <td style="text-align:center"><span class="badge bb">10 deals</span></td>
+  <td style="font-size:11px;max-width:300px;color:#475569">16/07 - Fup no Breno para entender como foi a visita de mapeamento.
+
+07/07 - Reunião Mensal com todas unidades para duvidas</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/4027945334" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Usina Coruripe - Carneirinho/MG</a></td>
+  <td><span class="badge bk">Atrasado</span></td>
+  <td style="text-align:center"><span class="badge bb">10 deals</span></td>
+  <td style="font-size:11px;max-width:300px;color:#475569">16/07 - Fup no Breno para entender como foi a visita de mapeamento.
+
+07/07 - Reunião Mensal com todas unidades para duvidas</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/31043463746" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Placas do Brasil</a></td>
+  <td><span class="badge bk">-</span></td>
+  <td style="text-align:center"><span class="badge bb">7 deals</span></td>
+  <td style="font-size:11px;max-width:300px;color:#475569">-</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ)</a></td>
+  <td><span class="badge bk">-</span></td>
+  <td style="text-align:center"><span class="badge bb">9 deals</span></td>
+  <td style="font-size:11px;max-width:300px;color:#475569">[ ] Retorno ao time VIBRA - Enviar Análise de Falha&nbsp;</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">VIBRA ENERGIA - Lubrax (RJ) - [TracOS]</a></td>
+  <td><span class="badge bk">-</span></td>
+  <td style="text-align:center"><span class="badge bb">9 deals</span></td>
+  <td style="font-size:11px;max-width:300px;color:#475569">-</td>
+</tr>
+<tr>
+  <td><a href="https://app.hubspot.com/contacts/7933635/company/32059413789" target="_blank" style="color:#08111F;text-decoration:underline;text-decoration-color:#F5BA1A;text-underline-offset:2px;font-weight:600;">Nissan - Resende - RJ</a></td>
+  <td><span class="badge bk">Late between 91 and 180 days</span></td>
+  <td style="text-align:center"><span class="badge bb">10 deals</span></td>
+  <td style="font-size:11px;max-width:300px;color:#475569">-</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<!-- SECTION 6: PATTERNS -->
+<div class="section">
+<h2>💡 Padrões Identificados nos Renovados (60 Meses)</h2>
+<div class="two-col">
+  <div>
+    <h3>Características em Comum</h3>
+    <ul style="padding-left:18px;line-height:1.8">
+      <li><strong>Churn Score ≤ 4</strong> em todos os casos (média 2.7/10)</li>
+      <li><strong>Features acessadas alta</strong> — média 9.3/10 vs ~5–6 base geral</li>
+      <li><strong>Atividades em aceleração</strong> — média +80% vs histórico individual nos 6m pré-renovação</li>
+      <li><strong>Savings logados</strong> em 8 de 8 contas</li>
+      <li><strong>Projetos saudáveis</strong> — 5 de 8 com healthy_project = true</li>
+      <li>Perfil industrial: <strong>Alimentos & Bebidas, Energia, Automotivo</strong></li>
+    </ul>
+  </div>
+  <div>
+    <h3>Benchmarks para Oportunidades</h3>
+    <table style="font-size:11px">
+      <tr><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9"><strong>Churn Score</strong></td><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9">≤ 4/10</td></tr>
+      <tr><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9"><strong>Features</strong></td><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9">≥ 7/10</td></tr>
+      <tr><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9"><strong>Atividades 6m</strong></td><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9">≥ 66 atividades</td></tr>
+      <tr><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9"><strong>Aceleração vs Hist.</strong></td><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9">≥ +60% positivo</td></tr>
+      <tr><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9"><strong>Savings logados</strong></td><td style="padding:5px 8px;border-bottom:1px solid #f1f5f9">Presente</td></tr>
+      <tr><td style="padding:5px 8px"><strong>Projeto Saudável</strong></td><td style="padding:5px 8px">Sim</td></tr>
+    </table>
+  </div>
+</div>
+</div>
+
+<!-- SECTION 7: OPPORTUNITIES -->
+<div class="opp-section">
+  <h2>🎯 Oportunidades de Renovação 60 Meses — 2026</h2>
+  <p class="sub-title">Top 30 contas com <code>contract_expiring</code> em 2026, rankeadas por similaridade com os padrões dos renovados. Scoring inclui aceleração de atividades vs histórico individual. Todas com Churn Score ≤ 4.</p>
+
+  <div class="benchmark-box">
+    <strong>Critérios de Scoring:</strong> Churn Score ≤4 (max 30pts) + Features ≥7 (max 25pts) + Atividades absolutas ≥66 (15pts) + 
+    <strong>🚀 Aceleração vs Histórico ≥+60% (20pts)</strong> + Savings logados (15pts) + Projeto Saudável (10pts) + ARR proporcional (10pts)
+  </div>
+
+  <div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">1</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/7218463841" target="_blank">DEXCO (Madeiras) - Itapetininga (SP)</a></span>
+          <span class="urgency-low">PLANEJAR D-238</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-high">🚀 +166.2% vs hist (80 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$75,495</span>
+          <span class="m">│ Setor:</span><span class="mv">Wood</span>
+          <span class="m">│ Vertical:</span><span class="mv">Pulp and Paper</span>
+          <span class="m">│ Owner:</span><span class="mv">Gabriel Martins</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">30.1 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (80)</span><span class="reason accel">Aceleracao excepcional (+166% vs hist)</span><span class="reason">Savings logados (2)</span><span class="reason">Savings $462k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S+ 117pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">238d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-31</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">2</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/47566730368" target="_blank">Bimbo - Gravataí (RS)</a></span>
+          <span class="urgency-high">URGENTE D-25</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-high">🚀 +140.3% vs hist (128 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">1/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$34,590</span>
+          <span class="m">│ Setor:</span><span class="mv">Food</span>
+          <span class="m">│ Vertical:</span><span class="mv">Nutrition</span>
+          <span class="m">│ Owner:</span><span class="mv">Fernando Barati</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">53.3 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (1/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (128)</span><span class="reason accel">Aceleracao excepcional (+140% vs hist)</span><span class="reason">Savings logados (3)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S+ 111pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#fca5a5;line-height:1">25d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-06-01</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">3</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/32860992927" target="_blank">GREENBRIER - Hortolândia/SP</a></span>
+          <span class="urgency-mid">ATENCAO D-115</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-pos">🚀 +51.2% vs hist (100 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$160,303</span>
+          <span class="m">│ Setor:</span><span class="mv">Metal-Mechanics</span>
+          <span class="m">│ Vertical:</span><span class="mv">Discrete Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Dantt Oliveira</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">66.1 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (100)</span><span class="reason accel">Aceleracao positiva (+51% vs hist)</span><span class="reason">Savings logados (1)</span><span class="reason">Savings $219k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S+ 110pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#93c5fd;line-height:1">115d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-08-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">4</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/7218463841" target="_blank">DEXCO (Madeiras) - Taquari (RS)</a></span>
+          <span class="urgency-low">PLANEJAR D-238</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-high">🚀 +118.1% vs hist (62 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$61,151</span>
+          <span class="m">│ Setor:</span><span class="mv">Wood</span>
+          <span class="m">│ Vertical:</span><span class="mv">Pulp and Paper</span>
+          <span class="m">│ Owner:</span><span class="mv">Gabriel Martins</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">28.4 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Bom engajamento abs (62)</span><span class="reason accel">Aceleracao excepcional (+118% vs hist)</span><span class="reason">Savings logados (8)</span><span class="reason">Savings $105k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 109pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">238d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-31</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">5</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/6909310985" target="_blank">Granado Pharmácias - Japeri, RJ</a></span>
+          <span class="urgency-low">PLANEJAR D-237</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Implementation</span>
+          <span class="accel-val accel-high">🚀 +86.0% vs hist (134 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#3b82f6">3/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$128,121</span>
+          <span class="m">│ Setor:</span><span class="mv">Pharmaceutical</span>
+          <span class="m">│ Vertical:</span><span class="mv">Consumer Goods and Services</span>
+          <span class="m">│ Owner:</span><span class="mv">Flávio Domingues</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">72 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score bom (3/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (134)</span><span class="reason accel">Aceleracao excepcional (+86% vs hist)</span><span class="reason">Savings logados (3)</span><span class="reason">Savings $180k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 108pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">237d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">6</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/7310108757" target="_blank">Belem Bioenergia Brasil - Tailândia/PA</a></span>
+          <span class="urgency-low">PLANEJAR D-146</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +31.9% vs hist (116 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">1/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$38,214</span>
+          <span class="m">│ Setor:</span><span class="mv">Agriculture</span>
+          <span class="m">│ Vertical:</span><span class="mv">Base Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Flávio Domingues</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">88 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (1/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (116)</span><span class="reason accel">Aceleracao positiva (+32% vs hist)</span><span class="reason">Savings logados (3)</span><span class="reason">Savings $626k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 108pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">146d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-09-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">7</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/7164727118" target="_blank">VIBRA ENERGIA - Lubrax (RJ) - [TracOS]</a></span>
+          <span class="urgency-low">PLANEJAR D-207</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-high">🚀 +107.1% vs hist (93 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#3b82f6">3/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$89,103</span>
+          <span class="m">│ Setor:</span><span class="mv">Oil and Gas</span>
+          <span class="m">│ Vertical:</span><span class="mv">Fuel and Energy</span>
+          <span class="m">│ Owner:</span><span class="mv">Caio Mesquita</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">44.9 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score bom (3/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (93)</span><span class="reason accel">Aceleracao excepcional (+107% vs hist)</span><span class="reason">Savings logados (1)</span><span class="reason">Savings $265k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 107pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">207d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-11-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">8</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/4558467269" target="_blank">Amsted-Maxion</a></span>
+          <span class="urgency-mid">ATENCAO D-84</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-high">🚀 +155.5% vs hist (81 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#3b82f6">3/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$25,651</span>
+          <span class="m">│ Setor:</span><span class="mv">Foundry</span>
+          <span class="m">│ Vertical:</span><span class="mv">Base Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Raul Tezza</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">31.7 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score bom (3/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Alto engajamento abs (81)</span><span class="reason accel">Aceleracao excepcional (+156% vs hist)</span><span class="reason">Savings logados (3)</span><span class="reason">Savings $235k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 106pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#93c5fd;line-height:1">84d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-07-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">9</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/31950945564" target="_blank">Ajinomoto Foods (Smart), Limeira/SP</a></span>
+          <span class="urgency-low">PLANEJAR D-176</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-high">🚀 +61.9% vs hist (86 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">7/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$31,025</span>
+          <span class="m">│ Setor:</span><span class="mv">Food</span>
+          <span class="m">│ Vertical:</span><span class="mv">Nutrition</span>
+          <span class="m">│ Owner:</span><span class="mv">Matheus Farias</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">53.1 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features boa (7/10)</span><span class="reason">Alto engajamento abs (86)</span><span class="reason accel">Aceleracao excepcional (+62% vs hist)</span><span class="reason">Savings logados (7)</span><span class="reason">Savings $767k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 106pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">176d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-10-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">10</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/31952103480" target="_blank">Elring Klinger</a></span>
+          <span class="urgency-low">PLANEJAR D-237</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Mature/Evangelist</span>
+          <span class="accel-val accel-high">🚀 +64.9% vs hist (51 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$106,409</span>
+          <span class="m">│ Setor:</span><span class="mv">Automotive</span>
+          <span class="m">│ Vertical:</span><span class="mv">Discrete Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">-</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">30.9 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Bom engajamento abs (51)</span><span class="reason accel">Aceleracao excepcional (+65% vs hist)</span><span class="reason">Savings logados (6)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 105pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">237d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">11</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/4858698456" target="_blank">Yamaha Motor - Manaus (AM)</a></span>
+          <span class="urgency-low">PLANEJAR D-237</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-high">🚀 +91.3% vs hist (157 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">8/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$253,849</span>
+          <span class="m">│ Setor:</span><span class="mv">Automotive</span>
+          <span class="m">│ Vertical:</span><span class="mv">Discrete Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Arthur Tkotz</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">82.1 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features boa (8/10)</span><span class="reason">Alto engajamento abs (157)</span><span class="reason accel">Aceleracao excepcional (+91% vs hist)</span><span class="reason">Savings logados (8)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 105pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">237d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">12</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/31952098999" target="_blank">Alpek Polyester - Suape, PE</a></span>
+          <span class="urgency-mid">ATENCAO D-85</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-high">🚀 +100.8% vs hist (65 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$83,790</span>
+          <span class="m">│ Setor:</span><span class="mv">Chemical</span>
+          <span class="m">│ Vertical:</span><span class="mv">Base Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Dantt Oliveira</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">32.4 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Bom engajamento abs (65)</span><span class="reason accel">Aceleracao excepcional (+101% vs hist)</span><span class="reason">Savings logados (13)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 105pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#93c5fd;line-height:1">85d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-07-31</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">13</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/7778059601" target="_blank">Terminal de Grãos do Maranhão (TEGRAM) - São Luís, MA</a></span>
+          <span class="urgency-low">PLANEJAR D-146</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-high">🚀 +62.7% vs hist (53 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$48,302</span>
+          <span class="m">│ Setor:</span><span class="mv">Logistics</span>
+          <span class="m">│ Vertical:</span><span class="mv">Base Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Daniel Del Paschoa</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">32.6 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Bom engajamento abs (53)</span><span class="reason accel">Aceleracao excepcional (+63% vs hist)</span><span class="reason">Savings logados (10)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 104pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">146d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-09-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">14</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/47566729767" target="_blank">INGREDION  - Balsa Nova (PR)</a></span>
+          <span class="urgency-low">PLANEJAR D-237</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-high">🚀 +144.2% vs hist (332 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#3b82f6">4/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$131,484</span>
+          <span class="m">│ Setor:</span><span class="mv">Food</span>
+          <span class="m">│ Vertical:</span><span class="mv">Nutrition</span>
+          <span class="m">│ Owner:</span><span class="mv">Gustavo Giovani</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">136 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score bom (4/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (332)</span><span class="reason accel">Aceleracao excepcional (+144% vs hist)</span><span class="reason">Savings logados (1)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 103pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">237d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">15</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/49830127902" target="_blank">Oceânica - Rio de Janeiro</a></span>
+          <span class="urgency-high">URGENTE D-23</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-pos">🚀 +49.5% vs hist (101 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$49,463</span>
+          <span class="m">│ Setor:</span><span class="mv">Oil and Gas</span>
+          <span class="m">│ Vertical:</span><span class="mv">Fuel and Energy</span>
+          <span class="m">│ Owner:</span><span class="mv">Caio Mesquita</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">67.5 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (101)</span><span class="reason accel">Aceleracao positiva (+50% vs hist)</span><span class="reason">Savings logados (1)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 103pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#fca5a5;line-height:1">23d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-05-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">16</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/31952114299" target="_blank">GM - São José dos Campos/SP</a></span>
+          <span class="urgency-low">PLANEJAR D-207</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +34.4% vs hist (122 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">1/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$57,936</span>
+          <span class="m">│ Setor:</span><span class="mv">Automotive</span>
+          <span class="m">│ Vertical:</span><span class="mv">Discrete Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Lucas Allgayer</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">90.8 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (1/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Alto engajamento abs (122)</span><span class="reason accel">Aceleracao positiva (+34% vs hist)</span><span class="reason">Savings logados (1)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 103pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">207d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-11-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">17</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/32059413789" target="_blank">Nissan - Resende - RJ</a></span>
+          <span class="urgency-low">PLANEJAR D-177</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-neg">🚀 -15.5% vs hist (116 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">1/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$332,342</span>
+          <span class="m">│ Setor:</span><span class="mv">Automotive</span>
+          <span class="m">│ Vertical:</span><span class="mv">Discrete Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Caio Mesquita</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">137.3 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (1/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Alto engajamento abs (116)</span><span class="reason accel">Leve queda (-15% vs hist)</span><span class="reason">Savings logados (4)</span><span class="reason">Savings $474k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 102pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">177d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-10-31</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">18</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/31950957574" target="_blank">Suzano Industrial - Mucuri/BA</a></span>
+          <span class="urgency-low">PLANEJAR D-237</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-high">🚀 +130.4% vs hist (56 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#3b82f6">3/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$415,876</span>
+          <span class="m">│ Setor:</span><span class="mv">Paper</span>
+          <span class="m">│ Vertical:</span><span class="mv">Pulp and Paper</span>
+          <span class="m">│ Owner:</span><span class="mv">Gustavo Giovani</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">24.3 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score bom (3/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Bom engajamento abs (56)</span><span class="reason accel">Aceleracao excepcional (+130% vs hist)</span><span class="reason">Savings logados (11)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 101pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">237d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">19</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/47566730368" target="_blank">Bimbo - Mogi das Cruzes (SP)</a></span>
+          <span class="urgency-high">URGENTE D-25</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-high">🚀 +118.4% vs hist (107 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#3b82f6">3/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$43,654</span>
+          <span class="m">│ Setor:</span><span class="mv">Food</span>
+          <span class="m">│ Vertical:</span><span class="mv">Nutrition</span>
+          <span class="m">│ Owner:</span><span class="mv">Fernando Barati</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">49 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score bom (3/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Alto engajamento abs (107)</span><span class="reason accel">Aceleracao excepcional (+118% vs hist)</span><span class="reason">Savings logados (1)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 101pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#fca5a5;line-height:1">25d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-06-01</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">20</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/6707905383" target="_blank">Fibraplac - Glorinha-RS / Recovery</a></span>
+          <span class="urgency-mid">ATENCAO D-84</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-pos">🚀 +35.4% vs hist (42 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$39,612</span>
+          <span class="m">│ Setor:</span><span class="mv">Wood</span>
+          <span class="m">│ Vertical:</span><span class="mv">Base Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Pedro Mendes</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">31 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Bom engajamento abs (42)</span><span class="reason accel">Aceleracao positiva (+35% vs hist)</span><span class="reason">Savings logados (1)</span><span class="reason">Savings $1058k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 101pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#93c5fd;line-height:1">84d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-07-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#F5BA1A22;color:#F5BA1A">21</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/49766692399" target="_blank">Innova - Unidade 4 Manaus</a></span>
+          <span class="urgency-low">PLANEJAR D-146</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-high">🚀 +98.7% vs hist (109 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">7/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$18,435</span>
+          <span class="m">│ Setor:</span><span class="mv">Plastic</span>
+          <span class="m">│ Vertical:</span><span class="mv">Discrete Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Flávio Domingues</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">54.8 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features boa (7/10)</span><span class="reason">Alto engajamento abs (109)</span><span class="reason accel">Aceleracao excepcional (+99% vs hist)</span><span class="reason">Savings logados (3)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#F5BA1A33;color:#F5BA1A;font-size:15px;padding:6px 16px;border:1px solid #F5BA1A55">S 100pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">146d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-09-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">22</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/15928066824" target="_blank">Iconic Lubrificantes - Duque de Caxias, RJ</a></span>
+          <span class="urgency-low">PLANEJAR D-207</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Risk of Churn</span>
+          <span class="accel-val accel-pos">🚀 +29.3% vs hist (85 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#3b82f6">4/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$116,196</span>
+          <span class="m">│ Setor:</span><span class="mv">Oil and Gas</span>
+          <span class="m">│ Vertical:</span><span class="mv">Fuel and Energy</span>
+          <span class="m">│ Owner:</span><span class="mv">Bruno Brunelli</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">65.8 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score bom (4/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Alto engajamento abs (85)</span><span class="reason accel">Aceleracao positiva (+29% vs hist)</span><span class="reason">Savings logados (5)</span><span class="reason">Savings $189k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 99pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">207d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-11-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">23</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/6580577127" target="_blank">Yara - Rio Grande, RS</a></span>
+          <span class="urgency-low">PLANEJAR D-146</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +59.1% vs hist (102 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#3b82f6">3/10</span>
+          <span class="m">│ Features:</span><span class="mv">10/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$84,048</span>
+          <span class="m">│ Setor:</span><span class="mv">Chemical</span>
+          <span class="m">│ Vertical:</span><span class="mv">Base Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Vinicius Borges</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">64.1 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score bom (3/10)</span><span class="reason">Features alta (10/10)</span><span class="reason">Alto engajamento abs (102)</span><span class="reason accel">Aceleracao positiva (+59% vs hist)</span><span class="reason">Savings logados (2)</span><span class="reason">Savings $2746k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 99pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">146d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-09-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">24</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/7218463841" target="_blank">DEXCO (Madeiras) - Agudos (SP)</a></span>
+          <span class="urgency-low">PLANEJAR D-238</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +37.5% vs hist (33 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$86,819</span>
+          <span class="m">│ Setor:</span><span class="mv">Wood</span>
+          <span class="m">│ Vertical:</span><span class="mv">Pulp and Paper</span>
+          <span class="m">│ Owner:</span><span class="mv">Gabriel Martins</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">24 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Engaj moderado (33)</span><span class="reason accel">Aceleracao positiva (+38% vs hist)</span><span class="reason">Savings logados (30)</span><span class="reason">Savings $387k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 97pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">238d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-31</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">25</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/8124576381" target="_blank">Millpar - Guarapuava</a></span>
+          <span class="urgency-low">PLANEJAR D-237</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +36.9% vs hist (21 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$57,734</span>
+          <span class="m">│ Setor:</span><span class="mv">Wood</span>
+          <span class="m">│ Vertical:</span><span class="mv">Pulp and Paper</span>
+          <span class="m">│ Owner:</span><span class="mv">Pedro Mendes</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">15.3 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Engaj moderado (21)</span><span class="reason accel">Aceleracao positiva (+37% vs hist)</span><span class="reason">Savings logados (41)</span><span class="reason">Savings $1766k</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 96pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">237d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">26</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/47566730368" target="_blank">Bimbo - Recife (PE)</a></span>
+          <span class="urgency-high">URGENTE D-25</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +43.6% vs hist (43 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$36,851</span>
+          <span class="m">│ Setor:</span><span class="mv">Food</span>
+          <span class="m">│ Vertical:</span><span class="mv">Nutrition</span>
+          <span class="m">│ Owner:</span><span class="mv">Fernando Barati</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">29.9 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Bom engajamento abs (43)</span><span class="reason accel">Aceleracao positiva (+44% vs hist)</span><span class="reason">Savings logados (4)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 96pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#fca5a5;line-height:1">25d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-06-01</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">27</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/31930310269" target="_blank">Nexteer Automotive - Porto Alegre-RS</a></span>
+          <span class="urgency-mid">ATENCAO D-115</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +18.1% vs hist (66 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$57,437</span>
+          <span class="m">│ Setor:</span><span class="mv">Automotive</span>
+          <span class="m">│ Vertical:</span><span class="mv">Discrete Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Gustavo Giovani</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">55.9 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (66)</span><span class="reason accel">Engajamento estavel (+18% vs hist)</span><span class="reason">Savings logados (1)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 96pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#93c5fd;line-height:1">115d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-08-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">28</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/39418006184" target="_blank">PAGRISA - Ulianópolis/PA</a></span>
+          <span class="urgency-low">PLANEJAR D-237</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +13.9% vs hist (87 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">2/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$54,058</span>
+          <span class="m">│ Setor:</span><span class="mv">Sugar and Alcohol</span>
+          <span class="m">│ Vertical:</span><span class="mv">Fuel and Energy</span>
+          <span class="m">│ Owner:</span><span class="mv">Flávio Domingues</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">76.4 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (2/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (87)</span><span class="reason accel">Engajamento estavel (+14% vs hist)</span><span class="reason">Savings logados (5)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 96pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">237d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-12-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">29</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/32412026422" target="_blank">AkzoNobel - Santo André</a></span>
+          <span class="urgency-low">PLANEJAR D-207</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Consolidation</span>
+          <span class="accel-val accel-pos">🚀 +12.0% vs hist (117 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">1/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$41,152</span>
+          <span class="m">│ Setor:</span><span class="mv">Chemical</span>
+          <span class="m">│ Vertical:</span><span class="mv">Base Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Arthur Tkotz</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">104.4 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (1/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (117)</span><span class="reason accel">Engajamento estavel (+12% vs hist)</span><span class="reason">Savings logados (3)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 96pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">207d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-11-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="opp-card">
+    <div class="opp-row">
+      <div class="rank" style="background:#22c55e22;color:#22c55e">30</div>
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <span class="opp-name"><a href="https://app.hubspot.com/contacts/7933635/company/49774586134" target="_blank">CSN INOVA - PRADA -MOGI DAS CRUZES (SP)</a></span>
+          <span class="urgency-low">PLANEJAR D-176</span>
+          <span class="badge" style="background:rgba(255,255,255,.08);color:rgba(255,255,255,.6);font-size:10px">Adoption</span>
+          <span class="accel-val accel-pos">🚀 +14.1% vs hist (173 atos)</span>
+        </div>
+        <div class="opp-meta">
+          <span class="m">Churn:</span><span class="mv" style="color:#22c55e">1/10</span>
+          <span class="m">│ Features:</span><span class="mv">9/10</span>
+          <span class="m">│ ARR:</span><span class="mv">$46,602</span>
+          <span class="m">│ Setor:</span><span class="mv">Metal-Mechanics</span>
+          <span class="m">│ Vertical:</span><span class="mv">Base Industry</span>
+          <span class="m">│ Owner:</span><span class="mv">Lucas Allgayer</span>
+          <span class="m">│ Hist.Avg:</span><span class="mv">151.7 atos/6m</span>
+        </div>
+        <div class="reasons">
+          <span class="reason">Score excelente (1/10)</span><span class="reason">Features alta (9/10)</span><span class="reason">Alto engajamento abs (173)</span><span class="reason accel">Engajamento estavel (+14% vs hist)</span><span class="reason">Savings logados (2)</span><span class="reason">Projeto saudavel</span>
+        </div>
+      </div>
+      <div style="text-align:right;min-width:130px">
+        <span class="score-pill" style="background:#22c55e33;color:#22c55e;font-size:15px;padding:6px 16px;border:1px solid #22c55e55">A+ 96pts</span>
+        <div style="margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px 10px">
+          <div style="font-size:10px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px">Renova em</div>
+          <div style="font-size:18px;font-weight:900;color:#86efac;line-height:1">176d</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:3px">2026-10-30</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p style="font-size:10px;color:rgba(255,255,255,.3);margin-top:16px">
+    Pool: 253 contas elegíveis (churn ≤4) de 525 com contract_expiring em 2026.
+    Exibindo Top 30 por pontuação. Aceleração = ((atividades últimos 6m − média histórica/período) / média histórica) × 100.
+  </p>
+</div>
+
+<!-- GLOSSÁRIO -->
+<div class="section" style="margin-top:24px">
+<h2>📖 Glossário & Metodologia</h2>
+<p style="font-size:12px;color:#64748b;margin-bottom:20px">Referência rápida de todos os indicadores e critérios utilizados neste relatório.</p>
+
+<div class="two-col" style="gap:24px">
+<div>
+
+<h3 style="margin-bottom:12px">Métricas das Contas</h3>
+<table style="font-size:12px">
+<thead><tr><th style="width:180px">Métrica</th><th>O que significa</th></tr></thead>
+<tbody>
+<tr><td><strong>Churn Score</strong></td><td>Score automático de risco de churn calculado pela Tractian (1–10). <span style="color:#22c55e;font-weight:600">1–2 = Muito saudável</span>, <span style="color:#3b82f6;font-weight:600">3–4 = Saudável</span>, <span style="color:#f59e0b;font-weight:600">5–6 = Atenção</span>, <span style="color:#ef4444;font-weight:600">7–10 = Risco</span>. Contas com score ≤4 foram consideradas elegíveis para recomendação.</td></tr>
+<tr><td><strong>Features Acessadas</strong></td><td>Quantidade de módulos/funcionalidades da plataforma Tractian que o cliente utiliza ativamente (escala 0–10). Média da base geral CS BR: ~5–6. Média dos renovados: 9.3/10. Alta adoção indica dependência positiva do produto.</td></tr>
+<tr><td><strong>Projeto Saudável</strong></td><td>Campo manual preenchido pelo CSM indicando se o projeto está funcionando dentro do esperado (<em>healthy_project</em> no HubSpot). "Sim" = projeto sem bloqueios críticos.</td></tr>
+<tr><td><strong>Identified Failure Rate</strong></td><td>Percentual de falhas de equipamento corretamente identificadas pela plataforma antes de acontecerem. Alta taxa indica maturidade e entrega de valor do produto.</td></tr>
+<tr><td><strong>Falhas 180d</strong></td><td>Número de falhas identificadas nos últimos 180 dias (<em>identified_failures_last_180_days</em>). Indica atividade recente de detecção.</td></tr>
+<tr><td><strong>Savings Logados</strong></td><td>Valor financeiro de economia gerada para o cliente e registrado na plataforma (<em>savings_logged_cost</em>). Exibido em USD (US$1 = R$5,15). Forte indicador de ROI percebido pelo cliente.</td></tr>
+<tr><td><strong>SmartTracs / Gateways</strong></td><td>Quantidade de sensores SmartTrac e Gateways contratados — indica o tamanho da operação monitorada.</td></tr>
+<tr><td><strong>Qtd. Renovações Assoc.</strong></td><td>Soma de renovações OPEX e CAPEX associadas ao deal no HubSpot (<em>quantity_of_renewals_opex + capex</em>). Indica histórico de renovações anteriores com o mesmo cliente.</td></tr>
+<tr><td><strong>ARR (USD)</strong></td><td>Annual Recurring Revenue — receita recorrente anual do contrato convertida para USD. MRR × 12 ÷ 5,15.</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin:20px 0 12px">Atividades & Aceleração</h3>
+<table style="font-size:12px">
+<thead><tr><th style="width:180px">Métrica</th><th>O que significa</th></tr></thead>
+<tbody>
+<tr><td><strong>Atividades 6m</strong></td><td>Total de interações registradas no HubSpot (ligações, reuniões, emails, notas) nos 6 meses anteriores à data de renovação (<em>contract_expiring</em>). Benchmark dos renovados: 72 atividades.</td></tr>
+<tr><td><strong>Média Hist. /6m</strong></td><td>Média histórica de atividades por período de 6 meses, calculada como: <em>total de atividades desde criação do deal ÷ número de períodos de 6 meses desde a criação</em>. Representa o ritmo "normal" de engajamento da conta.</td></tr>
+<tr><td><strong>Variação vs Hist.</strong></td><td>Quanto as atividades do último período de 6m desviaram da média histórica: <em>((atividades 6m − média histórica) ÷ média histórica) × 100</em>. <span style="color:#16a34a;font-weight:600">Verde = aceleração</span>, <span style="color:#dc2626;font-weight:600">vermelho = queda</span>. Padrão nos renovados: <strong>+80% em média</strong>.</td></tr>
+<tr><td><strong>🚀 Aceleração</strong></td><td>Quando a variação vs histórico é positiva e significativa (≥+20%). Indica que o time de CS está investindo mais tempo na conta próximo à renovação — padrão identificado em todos os 8 contratos renovados.</td></tr>
+</tbody>
+</table>
+
+</div>
+<div>
+
+<h3 style="margin-bottom:12px">Sistema de Pontuação — Oportunidades</h3>
+<p style="font-size:11px;color:#64748b;margin-bottom:10px">Cada oportunidade recebe pontos com base na similaridade com os padrões das 8 renovações de sucesso.</p>
+<table style="font-size:12px">
+<thead><tr><th>Critério</th><th style="text-align:center">Pts Máx.</th><th>Regra</th></tr></thead>
+<tbody>
+<tr><td><strong>Churn Score</strong></td><td style="text-align:center">30</td><td>≤2 → 30pts &nbsp;|&nbsp; ≤4 → 20pts &nbsp;|&nbsp; ≤6 → 5pts &nbsp;|&nbsp; >6 → −10pts</td></tr>
+<tr><td><strong>Features Acessadas</strong></td><td style="text-align:center">25</td><td>≥9/10 → 25pts &nbsp;|&nbsp; ≥7 → 15pts &nbsp;|&nbsp; ≥5 → 5pts &nbsp;|&nbsp; <5 → −5pts</td></tr>
+<tr><td style="color:#16a34a"><strong>🚀 Aceleração vs Hist.</strong></td><td style="text-align:center;color:#16a34a">20</td><td>≥+60% → 20pts &nbsp;|&nbsp; ≥+20% → 12pts &nbsp;|&nbsp; ≥0% → 5pts &nbsp;|&nbsp; <−20% → −10pts</td></tr>
+<tr><td><strong>Atividades (volume abs.)</strong></td><td style="text-align:center">15</td><td>≥66 → 15pts &nbsp;|&nbsp; ≥40 → 8pts &nbsp;|&nbsp; ≥20 → 3pts</td></tr>
+<tr><td><strong>Savings Logados</strong></td><td style="text-align:center">15</td><td>Presente → +10pts &nbsp;|&nbsp; Volume alto (>$97k USD) → +5pts extra</td></tr>
+<tr><td><strong>Projeto Saudável</strong></td><td style="text-align:center">10</td><td>healthy_project = true → 10pts &nbsp;|&nbsp; false → −5pts</td></tr>
+<tr><td><strong>ARR</strong></td><td style="text-align:center">10</td><td>Proporcional: 1pt a cada $50k ARR (máx. 10pts)</td></tr>
+</tbody>
+</table>
+<p style="font-size:10px;color:#94a3b8;margin-top:6px">Pré-requisito mínimo: Churn Score ≤ 4. Contas fora desse critério não aparecem nas recomendações independentemente da pontuação nos demais critérios.</p>
+
+<h3 style="margin:20px 0 12px">Grades de Classificação</h3>
+<table style="font-size:12px">
+<thead><tr><th>Grade</th><th>Pontuação</th><th>Interpretação</th></tr></thead>
+<tbody>
+<tr><td><span style="background:#F5BA122e;color:#F5BA1A;font-weight:800;padding:2px 10px;border-radius:10px">S+</span></td><td>≥ 110 pts</td><td>Perfil excepcional — replica quase todos os padrões dos renovados</td></tr>
+<tr><td><span style="background:#F5BA122e;color:#F5BA1A;font-weight:800;padding:2px 10px;border-radius:10px">S</span></td><td>100–109 pts</td><td>Perfil muito forte — alta probabilidade de receptividade a 60m</td></tr>
+<tr><td><span style="background:#22c55e22;color:#16a34a;font-weight:800;padding:2px 10px;border-radius:10px">A+</span></td><td>85–99 pts</td><td>Perfil sólido — abordar com proposta estruturada</td></tr>
+<tr><td><span style="background:#3b82f622;color:#1d4ed8;font-weight:800;padding:2px 10px;border-radius:10px">A</span></td><td>70–84 pts</td><td>Boa oportunidade — avaliar caso a caso antes de abordar</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin:20px 0 12px">Urgência de Renovação</h3>
+<table style="font-size:12px">
+<thead><tr><th>Tag</th><th>Critério</th><th>Ação sugerida</th></tr></thead>
+<tbody>
+<tr><td><span style="background:rgba(239,68,68,.2);color:#fca5a5;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:700">URGENTE</span></td><td>Renova em ≤ 60 dias</td><td>Contato imediato — conversa de renovação deve estar em andamento</td></tr>
+<tr><td><span style="background:rgba(59,130,246,.2);color:#93c5fd;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:700">ATENÇÃO</span></td><td>61–120 dias</td><td>Iniciar processo de renovação nas próximas semanas</td></tr>
+<tr><td><span style="background:rgba(34,197,94,.2);color:#86efac;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:700">PLANEJAR</span></td><td>> 120 dias</td><td>Garantir aceleração de atividades agora para chegar bem na renovação</td></tr>
+</tbody>
+</table>
+
+<h3 style="margin:20px 0 12px">Fontes de Dados</h3>
+<table style="font-size:12px">
+<thead><tr><th>Dado</th><th>Fonte</th></tr></thead>
+<tbody>
+<tr><td>Deals, stages, propriedades</td><td>HubSpot CRM — Pipeline CS BR (ID: 11226718)</td></tr>
+<tr><td>Atividades (ligações, emails, reuniões, notas)</td><td>HubSpot Engagements API (associações ao deal)</td></tr>
+<tr><td>Churn Score, Features, Savings, Healthy</td><td>Propriedades customizadas HubSpot (calculadas pela Tractian)</td></tr>
+<tr><td>Conversão de moeda</td><td>Taxa fixa: US$1,00 = R$5,15 — todos os valores exibidos em USD</td></tr>
+<tr><td>Data de análise</td><td>Maio 2026</td></tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+
+</div><!-- /container -->
+</body>
+</html>
